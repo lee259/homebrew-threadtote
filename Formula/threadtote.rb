@@ -1,9 +1,9 @@
 class Threadtote < Formula
   desc "Resume Codex and Claude Code sessions across devices"
   homepage "https://github.com/lee259/threadtote"
-  url "https://github.com/lee259/threadtote/releases/download/v0.4.3/threadtote-0.4.3-macos-arm64.tar.gz"
-  version "0.4.3"
-  sha256 "a3bb6a6e4deafa760bf73dece671e8c5087cffee70945ae713c71fb583396961"
+  url "https://github.com/lee259/ThreadTote/releases/download/v0.4.16/threadtote-0.4.16-macos-arm64.tar.gz"
+  version "0.4.16"
+  sha256 "3e16422662a3ede2fb98955caf44bf8feda1dc03eecd8362d5ca6bfa90606637"
   license "MIT"
 
   depends_on arch: :arm64
